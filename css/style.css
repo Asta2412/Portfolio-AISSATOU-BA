@@ -565,6 +565,11 @@ button {
     object-fit: contain;
 }
 
+.project-image img.project-img-full {
+    width: 100%;
+    object-fit: cover;
+}
+
 .project-card:hover .project-image img {
     transform: scale(1.05);
 }
